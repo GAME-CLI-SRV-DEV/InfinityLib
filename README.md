@@ -55,7 +55,7 @@ First you need to add InfinityLib to the `dependencies` section in your `pom.xml
 
 ```xml
 <dependency>
-    <groupId>io.github.mooy1</groupId>
+    <groupId>com.github.GAME-CLI-SRV-DEV</groupId>
     <artifactId>InfinityLib</artifactId>
     <version>SPECIFY VERSION HERE</version>
     <scope>compile</scope>
